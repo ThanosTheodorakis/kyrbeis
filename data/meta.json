@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:17:34+02:00",
+ "updated": "2026-11-29T10:41:32+02:00",
  "sources": [
   {
    "name": "aade",
@@ -55,7 +55,7 @@
    "url": "https://opeka.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "ypergasias",
@@ -169,5 +169,5 @@
   "researchers": 8,
   "disability": 5
  },
- "total": 123
+ "total": 124
 }
