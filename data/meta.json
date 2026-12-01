@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:37:25+02:00",
+ "updated": "2026-12-01T10:36:52+02:00",
  "sources": [
   {
    "name": "aade",
@@ -7,7 +7,7 @@
    "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
    "ok": true,
    "found": 30,
-   "kept": 27
+   "kept": 30
   },
   {
    "name": "minfin",
@@ -23,7 +23,7 @@
    "url": "https://www.mindev.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "efka",
@@ -31,7 +31,7 @@
    "url": "https://www.e-efka.gov.gr/el",
    "ok": true,
    "found": 20,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "dypa",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "hdb",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 61,
+   "found": 59,
    "kept": 0
   },
   {
@@ -118,8 +118,8 @@
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 14,
-   "kept": 14
+   "found": 16,
+   "kept": 16
   },
   {
    "name": "espa_calls",
@@ -155,19 +155,19 @@
   }
  ],
  "counts": {
-  "tax_deadline": 12,
-  "subsidy": 48,
-  "program": 56
+  "tax_deadline": 13,
+  "subsidy": 54,
+  "program": 61
  },
  "audience_counts": {
-  "households": 20,
-  "businesses": 22,
-  "farmers": 9,
+  "households": 21,
+  "businesses": 23,
+  "farmers": 10,
   "pensioners": 2,
   "workers": 8,
   "students": 12,
   "researchers": 8,
   "disability": 5
  },
- "total": 125
+ "total": 136
 }
