@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:36:52+02:00",
+ "updated": "2026-12-02T09:17:52+02:00",
  "sources": [
   {
    "name": "aade",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "mindev",
@@ -23,7 +23,7 @@
    "url": "https://www.mindev.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "efka",
@@ -55,7 +55,7 @@
    "url": "https://opeka.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "ypergasias",
@@ -63,7 +63,7 @@
    "url": "https://ypergasias.gov.gr/",
    "ok": true,
    "found": 12,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "ypen",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "hdb",
@@ -87,7 +87,7 @@
    "url": "https://minscfa.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "iky",
@@ -155,19 +155,19 @@
   }
  ],
  "counts": {
-  "tax_deadline": 13,
-  "subsidy": 54,
-  "program": 61
+  "tax_deadline": 14,
+  "subsidy": 56,
+  "program": 62
  },
  "audience_counts": {
-  "households": 21,
-  "businesses": 23,
-  "farmers": 10,
+  "households": 23,
+  "businesses": 24,
+  "farmers": 11,
   "pensioners": 2,
   "workers": 8,
-  "students": 12,
+  "students": 13,
   "researchers": 8,
   "disability": 5
  },
- "total": 136
+ "total": 140
 }
