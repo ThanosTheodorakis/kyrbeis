@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:17:52+02:00",
+ "updated": "2026-12-03T16:00:59+02:00",
  "sources": [
   {
    "name": "aade",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "mindev",
@@ -31,7 +31,7 @@
    "url": "https://www.e-efka.gov.gr/el",
    "ok": true,
    "found": 20,
-   "kept": 2
+   "kept": 4
   },
   {
    "name": "dypa",
@@ -39,7 +39,7 @@
    "url": "https://www.dypa.gov.gr/",
    "ok": true,
    "found": 20,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "primeminister",
@@ -55,7 +55,7 @@
    "url": "https://opeka.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 7
+   "kept": 9
   },
   {
    "name": "ypergasias",
@@ -95,7 +95,7 @@
    "url": "https://www.iky.gr/",
    "ok": true,
    "found": 24,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "elidek",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 59,
+   "found": 57,
    "kept": 0
   },
   {
@@ -118,8 +118,8 @@
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 16,
-   "kept": 16
+   "found": 15,
+   "kept": 15
   },
   {
    "name": "espa_calls",
@@ -155,19 +155,19 @@
   }
  ],
  "counts": {
-  "tax_deadline": 14,
-  "subsidy": 56,
-  "program": 62
+  "tax_deadline": 17,
+  "subsidy": 57,
+  "program": 66
  },
  "audience_counts": {
-  "households": 23,
+  "households": 24,
   "businesses": 24,
   "farmers": 11,
   "pensioners": 2,
-  "workers": 8,
+  "workers": 9,
   "students": 13,
   "researchers": 8,
   "disability": 5
  },
- "total": 140
+ "total": 148
 }
