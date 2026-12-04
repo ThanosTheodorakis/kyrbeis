@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:00:59+02:00",
+ "updated": "2026-12-04T09:20:21+02:00",
  "sources": [
   {
    "name": "aade",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "hdb",
@@ -156,18 +156,18 @@
  ],
  "counts": {
   "tax_deadline": 17,
-  "subsidy": 57,
-  "program": 66
+  "subsidy": 58,
+  "program": 67
  },
  "audience_counts": {
   "households": 24,
   "businesses": 24,
-  "farmers": 11,
+  "farmers": 12,
   "pensioners": 2,
   "workers": 9,
   "students": 13,
   "researchers": 8,
   "disability": 5
  },
- "total": 148
+ "total": 150
 }
