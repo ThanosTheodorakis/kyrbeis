@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:17:47+02:00",
+ "updated": "2026-12-06T10:49:23+02:00",
  "sources": [
   {
    "name": "aade",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "mindev",
@@ -118,8 +118,8 @@
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 14,
-   "kept": 14
+   "found": 13,
+   "kept": 13
   },
   {
    "name": "espa_calls",
@@ -156,7 +156,7 @@
  ],
  "counts": {
   "tax_deadline": 17,
-  "subsidy": 61,
+  "subsidy": 62,
   "program": 70
  },
  "audience_counts": {
@@ -169,5 +169,5 @@
   "researchers": 8,
   "disability": 5
  },
- "total": 153
+ "total": 155
 }
