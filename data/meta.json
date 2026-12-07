@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:49:23+02:00",
+ "updated": "2026-12-07T10:54:13+02:00",
  "sources": [
   {
    "name": "aade",
@@ -69,9 +69,9 @@
    "name": "ypen",
    "label": "Υπουργείο Περιβάλλοντος και Ενέργειας",
    "url": "https://ypen.gov.gr/",
-   "ok": true,
-   "found": 10,
-   "kept": 1
+   "ok": false,
+   "found": 0,
+   "error": "https://ypen.gov.gr/feed/: 503 Server Error: Service Unavailable for url: https://ypen.gov.gr/feed/"
   },
   {
    "name": "hdb",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 55,
+   "found": 53,
    "kept": 0
   },
   {
