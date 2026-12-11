@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:36:26+02:00",
+ "updated": "2026-12-11T09:17:46+02:00",
  "sources": [
   {
    "name": "aade",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "mindev",
@@ -39,7 +39,7 @@
    "url": "https://www.dypa.gov.gr/",
    "ok": true,
    "found": 20,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "primeminister",
@@ -87,7 +87,7 @@
    "url": "https://minscfa.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "iky",
@@ -95,7 +95,7 @@
    "url": "https://www.iky.gr/",
    "ok": true,
    "found": 24,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "elidek",
@@ -109,17 +109,17 @@
    "name": "minagric",
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
-   "ok": false,
-   "found": 0,
-   "error": "https://www.minagric.gr/: 503 Server Error: Service Unavailable for url: https://www.minagric.gr/"
+   "ok": true,
+   "found": 55,
+   "kept": 0
   },
   {
    "name": "diavgeia",
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 15,
-   "kept": 15
+   "found": 16,
+   "kept": 16
   },
   {
    "name": "espa_calls",
@@ -156,18 +156,18 @@
  ],
  "counts": {
   "tax_deadline": 18,
-  "subsidy": 70,
-  "program": 78
+  "subsidy": 74,
+  "program": 81
  },
  "audience_counts": {
-  "households": 27,
-  "businesses": 30,
+  "households": 28,
+  "businesses": 31,
   "farmers": 13,
   "pensioners": 2,
-  "workers": 12,
-  "students": 15,
+  "workers": 13,
+  "students": 16,
   "researchers": 9,
-  "disability": 5
+  "disability": 6
  },
- "total": 174
+ "total": 181
 }
