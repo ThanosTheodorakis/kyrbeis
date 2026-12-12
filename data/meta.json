@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:17:46+02:00",
+ "updated": "2026-12-12T11:10:11+02:00",
  "sources": [
   {
    "name": "aade",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "mindev",
@@ -31,7 +31,7 @@
    "url": "https://www.e-efka.gov.gr/el",
    "ok": true,
    "found": 20,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "dypa",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "hdb",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 55,
+   "found": 60,
    "kept": 0
   },
   {
@@ -156,18 +156,18 @@
  ],
  "counts": {
   "tax_deadline": 18,
-  "subsidy": 74,
-  "program": 81
+  "subsidy": 78,
+  "program": 84
  },
  "audience_counts": {
-  "households": 28,
-  "businesses": 31,
+  "households": 30,
+  "businesses": 32,
   "farmers": 13,
-  "pensioners": 2,
+  "pensioners": 3,
   "workers": 13,
   "students": 16,
   "researchers": 9,
-  "disability": 6
+  "disability": 7
  },
- "total": 181
+ "total": 187
 }
