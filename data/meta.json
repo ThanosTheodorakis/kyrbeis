@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:10:11+02:00",
+ "updated": "2026-12-13T09:53:18+02:00",
  "sources": [
   {
    "name": "aade",
@@ -7,7 +7,7 @@
    "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
    "ok": true,
    "found": 30,
-   "kept": 30
+   "kept": 29
   },
   {
    "name": "minfin",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 60,
+   "found": 58,
    "kept": 0
   },
   {
