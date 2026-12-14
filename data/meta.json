@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:53:18+02:00",
+ "updated": "2026-12-14T10:42:26+02:00",
  "sources": [
   {
    "name": "aade",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "hdb",
