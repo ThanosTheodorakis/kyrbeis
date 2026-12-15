@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:42:26+02:00",
+ "updated": "2026-12-15T10:28:22+02:00",
  "sources": [
   {
    "name": "aade",
@@ -7,7 +7,7 @@
    "url": "https://www.aade.gr/deltia-typoy-anakoinoseis",
    "ok": true,
    "found": 30,
-   "kept": 29
+   "kept": 30
   },
   {
    "name": "minfin",
@@ -15,7 +15,7 @@
    "url": "https://www.minfin.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 5
   },
   {
    "name": "mindev",
@@ -23,7 +23,7 @@
    "url": "https://www.mindev.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "efka",
@@ -39,7 +39,7 @@
    "url": "https://www.dypa.gov.gr/",
    "ok": true,
    "found": 20,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "primeminister",
@@ -63,7 +63,7 @@
    "url": "https://ypergasias.gov.gr/",
    "ok": true,
    "found": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "ypen",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "hdb",
@@ -87,7 +87,7 @@
    "url": "https://minscfa.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "iky",
@@ -110,7 +110,7 @@
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 58,
+   "found": 56,
    "kept": 0
   },
   {
@@ -118,8 +118,8 @@
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 16,
-   "kept": 16
+   "found": 17,
+   "kept": 17
   },
   {
    "name": "espa_calls",
@@ -155,19 +155,19 @@
   }
  ],
  "counts": {
-  "tax_deadline": 18,
-  "subsidy": 78,
-  "program": 84
+  "tax_deadline": 19,
+  "subsidy": 89,
+  "program": 89
  },
  "audience_counts": {
-  "households": 30,
-  "businesses": 32,
-  "farmers": 13,
+  "households": 34,
+  "businesses": 33,
+  "farmers": 14,
   "pensioners": 3,
-  "workers": 13,
+  "workers": 14,
   "students": 16,
-  "researchers": 9,
+  "researchers": 10,
   "disability": 7
  },
- "total": 187
+ "total": 201
 }
