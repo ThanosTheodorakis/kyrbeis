@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:45:23+02:00",
+ "updated": "2026-12-18T09:17:47+02:00",
  "sources": [
   {
    "name": "aade",
@@ -23,7 +23,7 @@
    "url": "https://www.mindev.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "efka",
@@ -39,7 +39,7 @@
    "url": "https://www.dypa.gov.gr/",
    "ok": true,
    "found": 20,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "primeminister",
@@ -71,7 +71,7 @@
    "url": "https://ypen.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "hdb",
@@ -87,7 +87,7 @@
    "url": "https://minscfa.gov.gr/",
    "ok": true,
    "found": 10,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "iky",
@@ -95,7 +95,7 @@
    "url": "https://www.iky.gr/",
    "ok": true,
    "found": 24,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "elidek",
@@ -103,14 +103,14 @@
    "url": "https://www.elidek.gr/",
    "ok": true,
    "found": 10,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "minagric",
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
    "ok": true,
-   "found": 52,
+   "found": 47,
    "kept": 0
   },
   {
@@ -118,8 +118,8 @@
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
    "ok": true,
-   "found": 18,
-   "kept": 18
+   "found": 17,
+   "kept": 17
   },
   {
    "name": "espa_calls",
@@ -156,18 +156,18 @@
  ],
  "counts": {
   "tax_deadline": 19,
-  "subsidy": 97,
-  "program": 97
+  "subsidy": 100,
+  "program": 99
  },
  "audience_counts": {
   "households": 37,
-  "businesses": 35,
+  "businesses": 36,
   "farmers": 16,
   "pensioners": 3,
   "workers": 14,
-  "students": 20,
-  "researchers": 12,
+  "students": 21,
+  "researchers": 13,
   "disability": 7
  },
- "total": 214
+ "total": 221
 }
