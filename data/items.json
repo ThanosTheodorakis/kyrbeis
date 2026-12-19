@@ -1,5 +1,98 @@
 [
  {
+  "source": "dypa",
+  "title": "Book vouchers valid until 31 December 2026",
+  "url": "https://www.dypa.gov.gr/eos-tis-31-dekemvrioy-i-aghora-vivlion-me-epitaghi-1",
+  "published": "2026-12-18",
+  "summary": "",
+  "categories": [
+   "subsidy"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [],
+  "uid": "d1644ad26cfd70a484746a3ae733c202943f16c6"
+ },
+ {
+  "source": "dypa",
+  "title": "Χειμερινές διακοπές με voucher κοινωνικού τουρισμού της ΔΥΠΑ Συνεχίζονται οι αιτήσεις συμμετοχής ξενοδοχείων-καταλυμάτων",
+  "url": "https://www.dypa.gov.gr/xeimerines-diakopes-me-voucher-koinonikou-toyrismou-tis-dypa-sinekhizontai-oi-aitiseis-simmetokhis-ksenodokhion-katalimaton-2",
+  "published": "2026-12-18",
+  "summary": "",
+  "categories": [
+   "subsidy",
+   "program"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [],
+  "uid": "ec61f019301b7d15d6a9752e5918c5742401f34d"
+ },
+ {
+  "source": "dypa",
+  "title": "Έως τις 31 Δεκεμβρίου η αγορά βιβλίων με επιταγή",
+  "url": "https://www.dypa.gov.gr/eos-tis-31-dekemvrioy-i-aghora-vivlion-me-epitaghi",
+  "published": "2026-12-18",
+  "summary": "",
+  "categories": [
+   "subsidy"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [],
+  "uid": "f33ab026311cd720b548fad7b09d0e38e5d9adef"
+ },
+ {
+  "source": "opeka",
+  "title": "276.144.313,30 ευρώ καταβάλλονται σε 1.070.343 δικαιούχους την Τρίτη 22/12/2026",
+  "url": "https://opeka.gov.gr/276-144-31330-eyro-katavallontai-se-1-070-343-dikaioychoys-tin-triti-22-12-2026/",
+  "published": "2026-12-18",
+  "summary": "276.144.313,30 ευρώ καταβάλλονται σε 1.070.343 δικαιούχους την Τρίτη 22/12/2026 Ο Οργανισμός Προνοιακών Επιδομάτων και Κοινωνικής Αλληλεγγύης (ΟΠΕΚΑ) ενημερώνει ότι την Τρίτη 22/12/2026 θα καταβληθούν τα επιδόματα για τον μήνα Δεκέμβριο έτους 2026, συνολικού ύψους 276.144.313,30 Ευρώ σε 1.070.343 δικαιούχους. Συγκεκριμένα: Επίδομα Παιδιού: 492.748 δικαιούχοι – 84.204.981,52 ευρώ Επίδομα Γέννησης: 9.898 δικαιούχοι – 13.010.300 ευρώ – Επίδομα […] The post appeared first on ΟΠΕΚΑ .",
+  "categories": [
+   "subsidy"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [
+   "households"
+  ],
+  "uid": "816662de5ea5d431968524f367c3e608fbb95209"
+ },
+ {
+  "source": "iky",
+  "title": "Πρόγραμμα Ελληνοβρετανικής Συνεργασίας για Υποτροφίες βραχείας διάρκειας – ΣΤ΄ κύκλος (ακαδημαϊκό έτος 2026-2027)",
+  "url": "https://www.iky.gr/programma-ellinovretanikis-synergasias-gia-ypotrofies-vracheias-diarkeias-st%ce%84-kyklos-metaptychiakes-kai-didaktorikes-spoudes-gia-to-akadimaiko-etos-2026-2027/",
+  "published": "2026-12-18",
+  "summary": "",
+  "categories": [
+   "program"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [
+   "students",
+   "researchers"
+  ],
+  "uid": "f5b8141feca271f960c4bdec816274f57d7a3dd5"
+ },
+ {
+  "source": "diavgeia",
+  "title": "Πρόσκληση υποβολής αιτήσεων χρηματοδότησης στη Δράση «ΕΝΙΣΧΥΣΗ νέων και υπό σύσταση Μεσαίων και Μεγάλων Επιχειρήσεων σε τομείς Στρατηγικών Τεχνολογιών για την Ευρώπη (STEP) και Άμυνας & Ασφάλειας (Defence)» (26ΚΕ, ΟΠΣ 26918)",
+  "url": "https://diavgeia.gov.gr/doc/ΨΙΣΩΗ-ΠΕΘ",
+  "published": "2026-12-18",
+  "summary": "ΑΔΑ ΨΙΣΩΗ-ΠΕΘ · 15",
+  "categories": [
+   "subsidy",
+   "program"
+  ],
+  "deadline": null,
+  "first_seen": "2026-12-19T09:50:32",
+  "audiences": [
+   "businesses"
+  ],
+  "uid": "ef48068e0233e885b9f244ed2c32fb8308f94a07"
+ },
+ {
   "source": "aade",
   "title": "Νέα ανάκληση μη ασφαλών αλκοολούχων ποτών (αποστάγματα φράουλας)",
   "url": "https://www.aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-17122026-0",
