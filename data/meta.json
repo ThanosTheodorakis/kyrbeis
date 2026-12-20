@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:50:32+02:00",
+ "updated": "2026-12-20T09:18:23+02:00",
  "sources": [
   {
    "name": "aade",
@@ -13,9 +13,9 @@
    "name": "minfin",
    "label": "Υπουργείο Εθνικής Οικονομίας & Οικονομικών",
    "url": "https://www.minfin.gov.gr/",
-   "ok": false,
-   "found": 0,
-   "error": "https://www.minfin.gov.gr/: https://www.minfin.gov.gr/: skipped, www.minfin.gov.gr was unreachable earlier in this run (ConnectionError)"
+   "ok": true,
+   "found": 10,
+   "kept": 2
   },
   {
    "name": "mindev",
@@ -61,65 +61,65 @@
    "name": "ypergasias",
    "label": "Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης",
    "url": "https://ypergasias.gov.gr/",
-   "ok": true,
-   "found": 12,
-   "kept": 1
+   "ok": false,
+   "found": 0,
+   "error": "https://ypergasias.gov.gr/feed/: https://ypergasias.gov.gr/feed/: HTTPSConnectionPool(host='ypergasias.gov.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSCo"
   },
   {
    "name": "ypen",
    "label": "Υπουργείο Περιβάλλοντος και Ενέργειας",
    "url": "https://ypen.gov.gr/",
-   "ok": true,
-   "found": 10,
-   "kept": 3
+   "ok": false,
+   "found": 0,
+   "error": "https://ypen.gov.gr/feed/: https://ypen.gov.gr/feed/: HTTPSConnectionPool(host='ypen.gov.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='ype"
   },
   {
    "name": "hdb",
    "label": "Ελληνική Αναπτυξιακή Τράπεζα – δάνεια και εγγυήσεις",
    "url": "https://hdb.gr/",
-   "ok": true,
-   "found": 10,
-   "kept": 0
+   "ok": false,
+   "found": 0,
+   "error": "https://hdb.gr/feed/: https://hdb.gr/feed/: HTTPSConnectionPool(host='hdb.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='hdb.gr', port=443)"
   },
   {
    "name": "minscfa",
    "label": "Υπουργείο Κοινωνικής Συνοχής και Οικογένειας",
    "url": "https://minscfa.gov.gr/",
-   "ok": true,
-   "found": 10,
-   "kept": 4
+   "ok": false,
+   "found": 0,
+   "error": "https://minscfa.gov.gr/feed/: https://minscfa.gov.gr/feed/: HTTPSConnectionPool(host='minscfa.gov.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection("
   },
   {
    "name": "iky",
    "label": "ΙΚΥ – υποτροφίες & Erasmus+",
    "url": "https://www.iky.gr/",
-   "ok": true,
-   "found": 24,
-   "kept": 11
+   "ok": false,
+   "found": 0,
+   "error": "https://www.iky.gr/feed/: https://www.iky.gr/feed/: HTTPSConnectionPool(host='www.iky.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.ik"
   },
   {
    "name": "elidek",
    "label": "ΕΛΙΔΕΚ – ερευνητικά προγράμματα & υποτροφίες",
    "url": "https://www.elidek.gr/",
-   "ok": true,
-   "found": 10,
-   "kept": 2
+   "ok": false,
+   "found": 0,
+   "error": "https://www.elidek.gr/feed/: https://www.elidek.gr/feed/: HTTPSConnectionPool(host='www.elidek.gr', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(hos"
   },
   {
    "name": "minagric",
    "label": "Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων",
    "url": "https://www.minagric.gr/",
-   "ok": true,
-   "found": 49,
-   "kept": 0
+   "ok": false,
+   "found": 0,
+   "error": "https://www.minagric.gr/: https://www.minagric.gr/: HTTPSConnectionPool(host='www.minagric.gr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mi"
   },
   {
    "name": "diavgeia",
    "label": "Διαύγεια – προκηρύξεις δράσεων",
    "url": "https://diavgeia.gov.gr/",
-   "ok": true,
-   "found": 18,
-   "kept": 18
+   "ok": false,
+   "found": 0,
+   "error": "προκήρυξη δράσης: https://diavgeia.gov.gr/opendata/search.json: HTTPSConnectionPool(host='diavgeia.gov.gr', port=443): Max retries exceeded with url: /opendata/search.json?subject=%CF%80%CF%81%CE%BF%C"
   },
   {
    "name": "espa_calls",
@@ -156,12 +156,12 @@
  ],
  "counts": {
   "tax_deadline": 19,
-  "subsidy": 105,
+  "subsidy": 106,
   "program": 102
  },
  "audience_counts": {
   "households": 38,
-  "businesses": 37,
+  "businesses": 38,
   "farmers": 16,
   "pensioners": 3,
   "workers": 14,
@@ -169,5 +169,5 @@
   "researchers": 14,
   "disability": 7
  },
- "total": 227
+ "total": 228
 }
